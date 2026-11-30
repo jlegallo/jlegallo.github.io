@@ -41,6 +41,7 @@ toc: false
 ### Refereed Articles (English)
 
 - Le Gallo, J. (forthcoming). [Exact inference for local multivariate Moran’s I and Geary’s c](https://onlinelibrary.wiley.com/journal/15384632). *Geographical Analysis*.
+- Chapel, C., Chasco, C., Hilal, M., Le Gallo, J., Velázquez, J. (forthcoming). [Economic evaluation of the benefits of the Natura 2000 network in 'Castilla y León' through rural tourism](https://onlinelibrary.wiley.com/journal/14679787). *Journal of Regional Science*.
 - Ben Youssef, F., Kriaa, M., Le Gallo, J. (2026). [Origin-country social protection regimes and migration intentions: Evidence from Tunisia](https://www.sciencedirect.com/science/article/pii/S0264999326004384). *Economic Modelling*.
 - Piedra-Peña, J.A., Breuillé, M., Le Gallo, J. (2026). [Borrowing size and functions from nearby cities: The mediating role of inter-municipal cooperation](https://onlinelibrary.wiley.com/doi/10.1111/jors.70103). *Journal of Regional Science*.
 - Flage, A., Le Gallo, J., Ruedin, D. (2026). [Discrimination during the Paris 2024 Olympics: Evidence from a field experiment on Airbnb](https://www.sciencedirect.com/science/article/abs/pii/S1051137726000483). *Journal of Housing Economics*, 74, 102167.
@@ -397,6 +398,7 @@ toc: false
 
 ### 5. Agricultural and Environmental Economics & Policies
 
+- Chapel, C., Chasco, C., Hilal, M., Le Gallo, J., Velázquez, J. (forthcoming). [Economic evaluation of the benefits of the Natura 2000 network in 'Castilla y León' through rural tourism](https://onlinelibrary.wiley.com/journal/14679787). *Journal of Regional Science*.
 - Dabou, Y., Le Gallo, J., Védrine, L. (2026). [How agricultural subsidies shape local employment: Evidence from the French support policies for mountain areas](https://link.springer.com/article/10.1007/s00168-026-01537-z). *Annals of Regional Science*, 75(3), 111.
 - Chapel, C., Hilal, M., Le Gallo, J. (2025). [Review and challenges in the economic valuation of green spaces](https://reunido.uniovi.es/index.php/EBL/article/view/21740). *Economics and Business Letters*, 14(1), 63–74.
 - Yobom, O., Le Gallo, J. (2025). [Food security and weather events: A multidimensional analysis in the West African Sahel for 2001–2017](https://journals.sagepub.com/doi/10.1177/00219096231225949). *Journal of Asian and African Studies*, 60(5), 2972–2993.
