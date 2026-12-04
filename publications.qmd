@@ -40,12 +40,12 @@ toc: false
 
 ### Refereed Articles (English)
 
-- Le Gallo, J. (2026). [Exact inference for local multivariate Moran’s I and Geary’s c](https://doi.org/10.1111/gean.70075). *Geographical Analysis*.
 - Chapel, C., Chasco, C., Hilal, M., Le Gallo, J., Velázquez, J. (forthcoming). [Economic evaluation of the benefits of the Natura 2000 network in 'Castilla y León' through rural tourism](https://onlinelibrary.wiley.com/journal/14679787). *Journal of Regional Science*.
-- Ben Youssef, F., Kriaa, M., Le Gallo, J. (2026). [Origin-country social protection regimes and migration intentions: Evidence from Tunisia](https://www.sciencedirect.com/science/article/pii/S0264999326004384). *Economic Modelling*.
+- Le Gallo, J. (2027). [Exact inference for local multivariate Moran’s I and Geary’s c](https://doi.org/10.1111/gean.70075). *Geographical Analysis*, 59(1), e70075.
+- Ben Youssef, F., Kriaa, M., Le Gallo, J. (2027). [Origin-country social protection regimes and migration intentions: Evidence from Tunisia](https://www.sciencedirect.com/science/article/pii/S0264999326004384). *Economic Modelling*, 166, 107909.
+- Marin, I., Dubé, J., Le Gallo, J. (2027). [The spatial structure of competitive interactions: Evidence from public procurement networks in Quebec](https://doi.org/10.1177/01600176261492720). *International Regional Science Review*, 50(1), 3–31.
 - Piedra-Peña, J.A., Breuillé, M., Le Gallo, J. (2026). [Borrowing size and functions from nearby cities: The mediating role of inter-municipal cooperation](https://onlinelibrary.wiley.com/doi/10.1111/jors.70103). *Journal of Regional Science*.
 - Flage, A., Le Gallo, J., Ruedin, D. (2026). [Discrimination during the Paris 2024 Olympics: Evidence from a field experiment on Airbnb](https://www.sciencedirect.com/science/article/abs/pii/S1051137726000483). *Journal of Housing Economics*, 74, 102167.
-- Marin, I., Dubé, J., Le Gallo, J. (2026). [The spatial structure of competitive interactions: Evidence from public procurement networks in Quebec](https://doi.org/10.1177/01600176261492720). *International Regional Science Review*.
 - Lei, R., Ay, J.S., Dupré, O., Le Gallo, J. (2026). [Housing wealth beyond prices: Individual portfolios, distant assets, and transfers in France 2011–2022](http://dx.doi.org/10.1111/roiw.70085). *Review of Income and Wealth*, 72(3), e70085.
 - Dabou, Y., Le Gallo, J., Védrine, L. (2026). [How agricultural subsidies shape local employment: Evidence from the French support policies for mountain areas](https://link.springer.com/article/10.1007/s00168-026-01537-z). *Annals of Regional Science*, 75(3), 111.
 - Breuillé, M., Delmas, L., Grivault, C., Le Gallo, J. (2026). [Evaluating fiscal equalization in France: Redistributive performance, cost-efficiency, and needs alignment](https://www.sciencedirect.com/science/article/pii/S3050502X26000094). *Global Challenges & Regional Science*, 6, 100032.
@@ -264,7 +264,7 @@ toc: false
 
 ### 1. Spatial Data Statistics and Econometrics
 
-- Le Gallo, J. (2026). [Exact inference for local multivariate Moran’s I and Geary’s c](https://doi.org/10.1111/gean.70075). *Geographical Analysis*.
+- Le Gallo, J. (2027). [Exact inference for local multivariate Moran’s I and Geary’s c](https://doi.org/10.1111/gean.70075). *Geographical Analysis*, 59(1), e70075.
 - Fadhuile, A., Le Gallo, J. (2026). [Introduction to the special issue: Recent advances in spatial statistics and spatial econometrics - selected papers from the 22nd International Workshop on Spatial Econometrics and Statistics (SEW 2024)](https://link.springer.com/article/10.1007/s10109-026-00504-8). *Journal of Geographical Systems*, 28(1), 1–5.
 - Debarsy, N., Le Gallo, J. (2026). [Econométrie des données spatiales: enjeux d'identification et perspectives](https://regionetdeveloppement.univ-tln.fr/wp-content/uploads/14-Legallo.pdf). *Région et Développement*, 62-2025.
 - Ling, Y., Le Gallo, J. (2025). [Choosing right Bayesian tools: A comparative study of modern Bayesian methods in spatial econometric models](https://www.mdpi.com/2225-1146/13/4/49). *Econometrics*, 13(4), 49.
@@ -310,8 +310,8 @@ toc: false
 
 ### 2. Location Choices and Spatial Distribution of Economic Activities
 
-- Ben Youssef, F., Kriaa, M., Le Gallo, J. (2026). [Origin-country social protection regimes and migration intentions: Evidence from Tunisia](https://www.sciencedirect.com/science/article/pii/S0264999326004384). *Economic Modelling*.
-- Marin, I., Dubé, J., Le Gallo, J. (2026). [The spatial structure of competitive interactions: Evidence from public procurement networks in Quebec](https://doi.org/10.1177/01600176261492720). *International Regional Science Review*.
+- Ben Youssef, F., Kriaa, M., Le Gallo, J. (2027). [Origin-country social protection regimes and migration intentions: Evidence from Tunisia](https://www.sciencedirect.com/science/article/pii/S0264999326004384). *Economic Modelling*, 166, 107909.
+- Marin, I., Dubé, J., Le Gallo, J. (2027). [The spatial structure of competitive interactions: Evidence from public procurement networks in Quebec](https://doi.org/10.1177/01600176261492720). *International Regional Science Review*, 50(1), 3–31.
 - Lei, R., Ay, J.S., Dupré, O., Le Gallo, J. (2026). [Housing wealth beyond prices: Individual portfolios, distant assets, and transfers in France 2011–2022](http://dx.doi.org/10.1111/roiw.70085). *Review of Income and Wealth*, 72(3), e70085.
 - Le Gallo, J. (2026). [Urban economics for sustainable transitions: Grand challenges in urban structure, the urban-rural gradient and city systems](https://www.frontiersin.org/journals/sustainable-cities/articles/10.3389/frsc.2026.1835029/full). *Frontiers in Sustainable Cities*, 8.
 - Dubé, J., Le Gallo, J., Champagne, M.-P., Hilal, M., Legros, D. (2026). [Can public investment in transport influence densification and land use? Evidence from the Tramway of Dijon (France)](https://www.sciencedirect.com/science/article/pii/S0967070X25004706). *Transport Policy*, 176, 103927.
