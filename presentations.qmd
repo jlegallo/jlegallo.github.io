@@ -6,6 +6,7 @@ title: "Presentations & Interviews"
 
 | Date | Event | Topic |
 |------|-------|-------|
+| Dec 2026 | Avant-dîners de science régionale de l'ASRDLF (with M. Breuillé) | [Les huit visages de la tension immobilière](https://asrdlf.org/avant-diners-de-science-regionale/) |
 | Aug 2023 | ERSA 2023 | [Spatial patterns and economic impacts of short-term rentals](https://www.youtube.com/watch?v=x5G7MSsfVyc&list=PLZOe8Rgc6WSwMZKYXxd_7zXbONiN0nfTZ&index=39) |
 | Feb 2023 | PUCA-POPSU | [Exode urbain : un mythe, des réalités](https://www.youtube.com/watch?v=Nr7gfUxzyn0) |
 | Nov 2022 | SecGo Seminars | [The empirical content of spatial spillovers: Identification and causality](https://youtu.be/Au26jPEGJZM?t=5) |
