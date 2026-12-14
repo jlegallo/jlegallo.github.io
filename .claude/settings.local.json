@@ -35,5 +35,9 @@
       "WebFetch(domain:hal.science)",
       "WebFetch(domain:www.researchgate.net)"
     ]
-  }
+  },
+  "enabledMcpjsonServers": [
+    "zotero"
+  ],
+  "enableAllProjectMcpServers": true
 }
