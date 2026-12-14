@@ -11,7 +11,7 @@ toc-depth: 2
 
 | Student | Since | Co-supervisor(s) | Partner |
 |---------|-------|------------------|---------|
-| Mohamed SEMMADI | 2026 | L. Bouzouina (LAET) | — |
+| Mohamed SEMMADI | 2026 | L. Bouzouina (LAET) | KEOLIS |
 | Simon DELAGE | 2024 | M.-L. Breuillé (INRAE) | Geoptis |
 | Louise PHUNG | 2023 | M.-L. Breuillé (INRAE) | CGDD |
 | François LAFONT | 2023 | M.-L. Breuillé (INRAE) | — |
